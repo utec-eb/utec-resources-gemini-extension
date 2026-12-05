@@ -1,0 +1,11 @@
+{
+  "name": "utec-resources",
+  "version": "1.0.0",
+  "description": "Heavy-industry engineering library for agents: robotics, PLCs, crane wheels, heat treating, CNC, material handling.",
+  "mcpServers": {
+    "utec-resources": {
+      "httpUrl": "https://resources.utec.co/mcp"
+    }
+  },
+  "contextFileName": "GEMINI.md"
+}
